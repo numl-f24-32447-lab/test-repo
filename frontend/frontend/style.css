@@ -1,0 +1,53 @@
+body {
+    font-family: Arial;
+    margin: 30px;
+}
+h1 {
+    font-size: 25px;
+    color: #333;
+}
+.form, .filters {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;   
+}
+input, select, button {
+    padding: 8px;
+    margin: 4px;
+    border: 1px solid #aaa;
+}
+button {
+    background: #ddd;
+    cursor: pointer;
+}
+button:hover {
+    background: #ccc;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+th, td {
+    border: 1px solid #aaa;
+    padding: 9px;
+    text-align: left;
+}
+
+th {
+    background: #ddd;
+}
+.summary {
+    background: white;
+    border: 1px solid #aaa;
+    margin-top: 15px;
+    padding: 15px;
+}
+.summary h2 {
+    margin-top: 0;
+}
+.total {
+    font-size: 20px;
+    font-weight: bold;
+}
