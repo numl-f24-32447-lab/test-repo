@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Web Engineering
 
 ## Run locally
@@ -7,3 +8,6 @@
 3. In `frontend/frontend`, run `npm.cmd run dev` and open the Vite URL it prints. The frontend proxies `/api` requests to the backend.
 
 The backend exposes `GET /health` and `GET`/`POST /api/items`.
+=======
+# test-repo
+>>>>>>> a7c943ecdd0144643c21b08b6e57d8411e31d4dc
